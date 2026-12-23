@@ -1,6 +1,6 @@
 {
   "currency": "KRW",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "categories": [
     {
       "id": "all",
@@ -34,8 +34,8 @@
       "name": "클라우드 드롭숄더 루즈 니트",
       "subtitle": "부드러운 헤어리 터치, 여유롭게 떨어지는 실루엣",
       "badge": "베스트",
-      "price": 24900,
-      "originalPrice": 32000,
+      "price": 16900,
+      "originalPrice": 22000,
       "costPrice": 11736,
       "rating": 4.7,
       "reviewCount": 5859,
@@ -54,7 +54,8 @@
         "thickness": "중간 두께 (겨울 이너 레이어드 추천)",
         "fit": "오버핏 · 드롭 숄더 · 옆트임",
         "season": "가을 / 겨울",
-        "details": "라운드넥, 긴소매, 스플릿(옆트임), 부드러운 터치감"
+        "details": "라운드넥, 긴소매, 스플릿(옆트임), 부드러운 터치감",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "올리브 그린",
@@ -119,7 +120,9 @@
           "rating": 5,
           "text": "가성비가 정말 좋은데 보풀도 별로 없고 관리하기 편해요. 친구가 어디서 샀냐고 물어봤어요."
         }
-      ]
+      ],
+      "temuId": "601099528957259",
+      "temuUrl": "https://www.temu.com/kr/g-601099528957259.html"
     },
     {
       "id": "mood-soft-mustang",
@@ -127,8 +130,8 @@
       "name": "무드 소프트 무스탕 자켓",
       "subtitle": "탱글한 인조 퍼와 스웨이드 안감의 크롭 무스탕",
       "badge": "인기",
-      "price": 59000,
-      "originalPrice": 79000,
+      "price": 40900,
+      "originalPrice": 53000,
       "costPrice": 28538,
       "rating": 4.8,
       "reviewCount": 1306,
@@ -147,7 +150,8 @@
         "thickness": "도톰함 (겨울 아우터)",
         "fit": "크롭 기장 · 스탠드업 칼라 · 여유 있는 품",
         "season": "가을 / 겨울",
-        "details": "인조 퍼, 스탠드업 칼라, 앞 버튼 잠금, 큐빅 후크 디테일"
+        "details": "인조 퍼, 스탠드업 칼라, 앞 버튼 잠금, 큐빅 후크 디테일",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "세피아 브라운",
@@ -203,7 +207,9 @@
           "rating": 4,
           "text": "안감이 스웨이드라 생각보다 따뜻해요. 77~88 사이즈인데 여유 있게 맞아서 니트를 입고도 괜찮아요."
         }
-      ]
+      ],
+      "temuId": "601099611281661",
+      "temuUrl": "https://www.temu.com/kr/g-601099611281661.html"
     },
     {
       "id": "reversible-long-puffer",
@@ -211,8 +217,8 @@
       "name": "리버서블 롱 패딩 코트",
       "subtitle": "양면 착용 — 보들보들 플리스로 뒤집어 입어도 예쁜 롱 패딩",
       "badge": "BEST",
-      "price": 49000,
-      "originalPrice": 63000,
+      "price": 39900,
+      "originalPrice": 52000,
       "costPrice": 24528,
       "rating": 4.7,
       "reviewCount": 890,
@@ -231,7 +237,8 @@
         "thickness": "도톰함 (한파 대응)",
         "fit": "롱 기장 · 슬림 스트레이트 · 래글런 소매",
         "season": "가을 / 겨울",
-        "details": "양면(리버서블) 착용, 후드, 방풍 마감, 앞 포켓"
+        "details": "양면(리버서블) 착용, 후드, 방풍 마감, 앞 포켓",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "블랙",
@@ -288,7 +295,9 @@
           "rating": 4,
           "text": "170cm인데 무릎까지 오는 길이라 좋았어요. 착용감이 좋고 사진과 설명이 일치합니다."
         }
-      ]
+      ],
+      "temuId": "601101523794698",
+      "temuUrl": "https://www.temu.com/kr/g-601101523794698.html"
     },
     {
       "id": "winter-corduroy-wide-pants",
@@ -296,8 +305,8 @@
       "name": "윈터 플리스 코듀로이 와이드 팬츠",
       "subtitle": "골지 코듀로이 겉감에 도톰한 플리스 안감을 넣은 겨울 와이드 팬츠",
       "badge": "베스트",
-      "price": 22900,
-      "originalPrice": 29000,
+      "price": 14900,
+      "originalPrice": 20000,
       "costPrice": 10355,
       "rating": 4.7,
       "reviewCount": 517,
@@ -316,7 +325,8 @@
         "thickness": "도톰함 (겨울용)",
         "fit": "하이웨스트 · 와이드 · 밴딩 허리",
         "season": "가을 / 겨울",
-        "details": "코듀로이 결, 플리스 안감, 사이드 포켓, 스트링 허리"
+        "details": "코듀로이 결, 플리스 안감, 사이드 포켓, 스트링 허리",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "네이비",
@@ -370,7 +380,9 @@
           "rating": 5,
           "text": "허리 밴딩과 스트링으로 편하게 조절할 수 있어요. 블랙 컬러라 어디에나 잘 어울리고 활동하기 편해요."
         }
-      ]
+      ],
+      "temuId": "601103949057985",
+      "temuUrl": "https://www.temu.com/kr/g-601103949057985.html"
     },
     {
       "id": "classic-triangle-shawl",
@@ -398,7 +410,8 @@
         "thickness": "도톰함 (가을 / 겨울용)",
         "fit": "삼각 숄 · 프리 사이즈 (190 × 129cm)",
         "season": "가을 / 겨울",
-        "details": "단색, 우아한 스타일, 주말 캐주얼 겸용"
+        "details": "단색, 우아한 스타일, 주말 캐주얼 겸용",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "레드",
@@ -452,7 +465,9 @@
           "rating": 4,
           "text": "색이 사진과 비슷해요. 선물용으로도 좋을 것 같아요."
         }
-      ]
+      ],
+      "temuId": "601105138134288",
+      "temuUrl": "https://www.temu.com/kr/g-601105138134288.html"
     },
     {
       "id": "heart-jacquard-loungewear",
@@ -480,7 +495,8 @@
         "thickness": "도톰함 (플리스)",
         "fit": "정사이즈 · 라운드넥 · 긴팔 + 롱 팬츠",
         "season": "가을 / 겨울",
-        "details": "상하의 SET (2pcs), 하트 자카드, 벨트 없음"
+        "details": "상하의 SET (2pcs), 하트 자카드, 벨트 없음",
+        "origin": "중국 (해외 구매대행 직배송)"
       },
       "colors": [
         "라이트 블루",
@@ -541,7 +557,9 @@
           "rating": 4,
           "text": "세탁 후에 입으면 아주 따뜻한 겨울을 보낼 수 있을 것 같아요. 처음 입을 때는 보풀이 조금 날리니 세탁 후 착용을 추천해요."
         }
-      ]
+      ],
+      "temuId": "605635617873162",
+      "temuUrl": "https://www.temu.com/kr/g-605635617873162.html"
     }
   ]
 }
