@@ -42,7 +42,9 @@
 
       var rate = M.discountRate(p);
       var ship = cfg.shipping || {};
-      var shipNote = (ship.freeThreshold ? (M.won(ship.freeThreshold) + ' 이상 무료배송 · 그 아래 ' + M.won(ship.fee)) : '무료배송') + (ship.note ? ' · ' + ship.note : '');
+      var shipNote = !Number(ship.fee || 0)
+        ? (ship.note || '전 상품 무료배송')
+        : ((ship.freeThreshold ? (M.won(ship.freeThreshold) + ' 이상 무료배송 · 그 아래 ' + M.won(ship.fee)) : '무료배송') + (ship.note ? ' · ' + ship.note : ''));
 
       root.innerHTML =
         '<nav class="crumbs"><a href="index.html">홈</a> &nbsp;/&nbsp; <a href="index.html?cat=' + encodeURIComponent(p.category) + '#collection">' + esc(catMap[p.category] || '') + '</a> &nbsp;/&nbsp; <span>' + esc(p.name) + '</span></nav>' +
