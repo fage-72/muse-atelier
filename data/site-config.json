@@ -1,0 +1,54 @@
+{
+  "brand": {
+    "name": "MUSE ATELIER",
+    "nameKo": "뮤즈 아틀리에",
+    "tagline": "매일 아침, 손이 먼저 가는 옷",
+    "description": "유행보다 오래 입는 감각. 겨울의 온도를 담은 셀렉션을 매주 새로 고릅니다.",
+    "hero": {
+      "eyebrow": "2026 WINTER COLLECTION",
+      "title": "겨울의 온도,\n부드럽게 입다",
+      "subtitle": "도톰한 니트부터 보온 여유 있는 아우터까지. 이번 시즌 가장 손이 많이 갈 아이템만 골라 담았습니다.",
+      "image": "assets/products/coat/coat-main.jpg",
+      "buttonText": "컬렉션 보기",
+      "buttonLink": "#collection"
+    },
+    "announcement": "5만원 이상 구매 시 무료배송 · 오후 2시 이전 주문 시 당일 출고(영업일 기준)"
+  },
+  "contact": {
+    "kakaoLabel": "카카오톡 상담",
+    "kakaoUrl": "",
+    "instagramUrl": "",
+    "phone": "",
+    "email": "",
+    "hours": "평일 10:00 – 17:00 (주말·공휴일 휴무)"
+  },
+  "bankAccount": {
+    "bank": "은행명",
+    "number": "000-0000-0000",
+    "holder": "예금주",
+    "note": "무통장 입금 시 주문자명과 동일한 이름으로 입금해 주세요. 입금 확인 후 순차적으로 출고됩니다."
+  },
+  "shipping": {
+    "fee": 3500,
+    "freeThreshold": 50000,
+    "note": "국내 배송 · 평균 출고 1~2영업일 · 택배사 사정에 따라 1~3일 소요"
+  },
+  "order": {
+    "inquiryNote": "주문서를 복사해 카카오톡 채널이나 문자로 보내주시면 확인 후 입금 안내를 드립니다.",
+    "smsNumber": ""
+  },
+  "business": {
+    "companyName": "뮤즈 아틀리에",
+    "representative": "대표자명",
+    "registrationNumber": "000-00-00000",
+    "mailOrderNumber": "제0000-서울강남-0000호",
+    "address": "서울특별시 강남구 일원로 000, 2층",
+    "phone": "02-000-0000",
+    "email": "hello@museatelier.kr",
+    "hostingNote": "본 사이트는 GitHub Pages로 운영됩니다."
+  },
+  "links": {
+    "customDomain": "",
+    "githubRepo": "https://github.com/fage-72/muse-atelier"
+  }
+}
