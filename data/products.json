@@ -2,12 +2,30 @@
   "currency": "KRW",
   "updatedAt": "2026-12-23",
   "categories": [
-    { "id": "all", "name": "전체" },
-    { "id": "knit", "name": "니트 · 스웨터" },
-    { "id": "outer", "name": "아우터" },
-    { "id": "pants", "name": "팬츠" },
-    { "id": "acc", "name": "액세서리" },
-    { "id": "home", "name": "홈웨어" }
+    {
+      "id": "all",
+      "name": "전체"
+    },
+    {
+      "id": "knit",
+      "name": "니트 · 스웨터"
+    },
+    {
+      "id": "outer",
+      "name": "아우터"
+    },
+    {
+      "id": "pants",
+      "name": "팬츠"
+    },
+    {
+      "id": "acc",
+      "name": "액세서리"
+    },
+    {
+      "id": "home",
+      "name": "홈웨어"
+    }
   ],
   "products": [
     {
@@ -36,8 +54,21 @@
         "season": "가을 / 겨울",
         "details": "라운드넥, 긴소매, 스플릿(옆트임), 부드러운 터치감"
       },
-      "colors": ["올리브 그린", "살구", "블랙", "버건디", "차콜 그레이", "핑크 레드"],
-      "sizes": ["66", "77", "88", "99", "110"],
+      "colors": [
+        "올리브 그린",
+        "살구",
+        "블랙",
+        "버건디",
+        "차콜 그레이",
+        "핑크 레드"
+      ],
+      "sizes": [
+        "66",
+        "77",
+        "88",
+        "99",
+        "110"
+      ],
       "sizeAdvice": "오버핏으로 나와 정사이즈를 추천해요. 딱 맞게 입고 싶다면 한 사이즈 다운도 좋아요. (구매자 응답: 정사이즈 83% · 크게 나옴 14% · 작게 나옴 3%)",
       "colorImages": {
         "올리브 그린": "assets/products/sweater/sweater-main.jpg",
@@ -114,8 +145,16 @@
         "season": "가을 / 겨울",
         "details": "인조 퍼, 스탠드업 칼라, 앞 버튼 잠금, 큐빅 후크 디테일"
       },
-      "colors": ["세피아 브라운", "블랙", "아이보리"],
-      "sizes": ["44", "55", "66"],
+      "colors": [
+        "세피아 브라운",
+        "블랙",
+        "아이보리"
+      ],
+      "sizes": [
+        "44",
+        "55",
+        "66"
+      ],
       "sizeAdvice": "여유 있게 나오는 편이라 평소 사이즈 추천. 안에 도톰한 니트를 입을 계획이라면 한 사이즈 업도 좋아요. (구매자 응답: 정사이즈 79% · 크게 나옴 20% · 작게 나옴 1%)",
       "colorImages": {
         "세피아 브라운": "assets/products/coat/coat-main.jpg",
@@ -188,12 +227,22 @@
         "season": "가을 / 겨울",
         "details": "양면(리버서블) 착용, 후드, 방풍 마감, 앞 포켓"
       },
-      "colors": ["블랙", "포레스트 그린", "커피 브라운", "네이비"],
-      "sizes": ["66", "77", "88", "99", "110"],
+      "colors": [
+        "블랙",
+        "포레스트 그린",
+        "커피 브라운",
+        "네이비"
+      ],
+      "sizes": [
+        "66",
+        "77",
+        "88",
+        "99",
+        "110"
+      ],
       "sizeAdvice": "정사이즈로 나와 평소 사이즈를 추천해요. 두꺼운 니트를 자주 입는다면 한 사이즈 업도 좋아요. (구매자 응답: 정사이즈 90% · 크게 나옴 6% · 작게 나옴 4%)",
       "colorImages": {
         "블랙": "assets/products/padded/padded-main.jpg",
-        "포레스트 그린": "assets/products/padded/color-fern.jpg",
         "커피 브라운": "assets/products/padded/color-coffee.jpg",
         "네이비": "assets/products/padded/color-navy.jpg"
       },
@@ -203,7 +252,6 @@
         "assets/products/padded/padded-3.jpg",
         "assets/products/padded/padded-4.jpg",
         "assets/products/padded/padded-5.jpg",
-        "assets/products/padded/color-fern.jpg",
         "assets/products/padded/color-coffee.jpg",
         "assets/products/padded/color-navy.jpg"
       ],
@@ -262,16 +310,25 @@
         "season": "가을 / 겨울",
         "details": "코듀로이 결, 플리스 안감, 사이드 포켓, 스트링 허리"
       },
-      "colors": ["네이비", "블랙", "카키"],
-      "sizes": ["44", "55", "66", "77", "88"],
+      "colors": [
+        "네이비",
+        "블랙",
+        "카키"
+      ],
+      "sizes": [
+        "44",
+        "55",
+        "66",
+        "77",
+        "88"
+      ],
       "sizeAdvice": "정사이즈로 나와 평소 사이즈를 추천해요. (구매자 응답: 정사이즈 90% · 크게 나옴 7% · 작게 나옴 3%)",
       "colorImages": {
-        "네이비": "assets/products/pants/pants-main.jpg",
+        "네이비": "assets/products/pants/pants-2.jpg",
         "블랙": "assets/products/pants/color-black.jpg",
         "카키": "assets/products/pants/color-khaki.jpg"
       },
       "images": [
-        "assets/products/pants/pants-main.jpg",
         "assets/products/pants/pants-2.jpg",
         "assets/products/pants/pants-3.jpg",
         "assets/products/pants/pants-4.jpg",
@@ -280,7 +337,6 @@
         "assets/products/pants/color-khaki.jpg"
       ],
       "detailImages": [
-        "assets/products/pants/pants-2.jpg",
         "assets/products/pants/pants-3.jpg",
         "assets/products/pants/pants-4.jpg",
         "assets/products/pants/pants-5.jpg"
@@ -334,8 +390,19 @@
         "season": "가을 / 겨울",
         "details": "단색, 우아한 스타일, 주말 캐주얼 겸용"
       },
-      "colors": ["레드", "화이트", "블랙", "카키", "그린", "라이트 그레이", "카멜", "다크 그레이"],
-      "sizes": ["프리 (190 × 129cm)"],
+      "colors": [
+        "레드",
+        "화이트",
+        "블랙",
+        "카키",
+        "그린",
+        "라이트 그레이",
+        "카멜",
+        "다크 그레이"
+      ],
+      "sizes": [
+        "프리 (190 × 129cm)"
+      ],
       "sizeAdvice": "프리 사이즈로 누구나 착용 가능한 삼각 숄입니다. (190 × 129cm)",
       "colorImages": {},
       "images": [
@@ -403,18 +470,28 @@
         "season": "가을 / 겨울",
         "details": "상하의 SET (2pcs), 하트 자카드, 벨트 없음"
       },
-      "colors": ["라이트 블루", "피치 핑크", "라이트 퍼플", "레드", "실버 그레이"],
-      "sizes": ["55", "66", "77", "88"],
+      "colors": [
+        "라이트 블루",
+        "피치 핑크",
+        "라이트 퍼플",
+        "레드",
+        "실버 그레이"
+      ],
+      "sizes": [
+        "55",
+        "66",
+        "77",
+        "88"
+      ],
       "sizeAdvice": "정사이즈로 나와 평소 사이즈를 추천해요. (구매자 응답: 정사이즈 94% · 크게 나옴 3% · 작게 나옴 3%)",
       "colorImages": {
-        "라이트 블루": "assets/products/pajama/pajama-main.jpg",
+        "라이트 블루": "assets/products/pajama/pajama-2.jpg",
         "피치 핑크": "assets/products/pajama/color-pinkred.jpg",
         "라이트 퍼플": "assets/products/pajama/color-purple.jpg",
         "레드": "assets/products/pajama/color-red.jpg",
         "실버 그레이": "assets/products/pajama/color-silver.jpg"
       },
       "images": [
-        "assets/products/pajama/pajama-main.jpg",
         "assets/products/pajama/pajama-2.jpg",
         "assets/products/pajama/pajama-3.jpg",
         "assets/products/pajama/pajama-4.jpg",
@@ -426,10 +503,10 @@
         "assets/products/pajama/color-silver.jpg"
       ],
       "detailImages": [
-        "assets/products/pajama/pajama-2.jpg",
         "assets/products/pajama/pajama-3.jpg",
         "assets/products/pajama/pajama-4.jpg",
-        "assets/products/pajama/pajama-5.jpg"
+        "assets/products/pajama/pajama-5.jpg",
+        "assets/products/pajama/pajama-6.jpg"
       ],
       "reviews": [
         {
