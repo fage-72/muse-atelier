@@ -1,6 +1,6 @@
 {
   "currency": "KRW",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-28",
   "categories": [
     {
       "id": "all",
@@ -477,7 +477,7 @@
       "badge": "인기",
       "price": 18900,
       "originalPrice": 24000,
-      "costPrice": 8835,
+      "costPrice": 9776,
       "rating": 4.8,
       "reviewCount": 711,
       "soldCount": "7.14만",
