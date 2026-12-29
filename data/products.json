@@ -1,6 +1,6 @@
 {
   "currency": "KRW",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "categories": [
     {
       "id": "all",
@@ -130,9 +130,9 @@
       "name": "무드 소프트 무스탕 자켓",
       "subtitle": "탱글한 인조 퍼와 스웨이드 안감의 크롭 무스탕",
       "badge": "인기",
-      "price": 40900,
+      "price": 44900,
       "originalPrice": 53000,
-      "costPrice": 28538,
+      "costPrice": 31358,
       "rating": 4.8,
       "reviewCount": 1306,
       "soldCount": "2.98만",
